@@ -1,0 +1,17 @@
+# Keep LF line endings in the repo and working tree on every OS,
+# matching Biome's formatter (lineEnding: lf).
+* text=auto eol=lf
+
+# Binary assets: never touch line endings.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ktx2 binary
+*.glb binary
+*.ogg binary
+*.mp3 binary
+*.m4a binary
+*.wav binary
+*.woff binary
+*.woff2 binary
